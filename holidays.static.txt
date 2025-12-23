@@ -1,0 +1,2 @@
+# Festivi locali non sempre coperti dalle API (uno per riga, formato yyyy-mm-dd).
+2025-06-29

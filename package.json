@@ -1,0 +1,19 @@
+{
+  "name": "auto-button-service",
+  "version": "1.0.0",
+  "description": "Always-on local HTTP service that automates a backoffice login and button click via Puppeteer",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "axios": "^1.7.9",
+    "dotenv": "^16.4.5",
+    "fastify": "^4.27.2",
+    "node-cron": "^3.0.3",
+    "p-queue": "^7.4.1",
+    "pino": "^9.2.0",
+    "puppeteer": "^22.13.0"
+  }
+}
