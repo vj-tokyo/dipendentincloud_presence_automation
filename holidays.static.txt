@@ -1,2 +1,3 @@
-# Festivi locali non sempre coperti dalle API (uno per riga, formato yyyy-mm-dd).
+# Local holidays not always covered by APIs (one per line, yyyy-mm-dd format).
+# Example: Rome's patron saint day (San Pietro e Paolo)
 2025-06-29
